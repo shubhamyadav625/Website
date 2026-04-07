@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Baithak Cafe</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS LINK -->
+    <link rel="stylesheet" href="arr.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header>
+    <div class="logo">BAITHAK <span>CAFE</span></div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="hero-text">
+        <h1>Ek <span>Baithak</span>, Ho Jaye ☕</h1>
+        <p><i>Best place to hangout with friends</i></p>
+        <button id="whatsappBtn">Order on WhatsApp</button>
+        <button id="instagramBtn">Order on Instagram</button>
+    </div>
+</section>
+
+<!-- MENU -->
+<section class="menu-section" id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu">
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.ogCtkoQi3U1nx_OqFNT4gAHaLG?w=123&h=184&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Cold Coffee">
+            <h3>Cold Coffee</h3>
+            <p>₹60</p>
+            <button onclick="addToCart('Cold Coffee',60)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.8o8-bYdjh09244LAuDmypwHaHa?w=192&h=192&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Burger">
+            <h3>Burger</h3>
+            <p>₹70</p>
+            <button onclick="addToCart('Burger',70)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.yaSrcyT0B2K6jPrvyRtBAAHaL1?w=115&h=185&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Pizza">
+            <h3>Veg Sandwich</h3>
+            <p>₹90</p>
+            <button onclick="addToCart('Veg Sandwich',90)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.5tzQjdvXS8b67pJdiXvoEQHaI_?w=150&h=182&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="French Fries">
+            <h3>French Fries</h3>
+            <p>₹80</p>
+            <button onclick="addToCart('French Fries',80)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.g19H5iKSGpvwnHU0boYz6QHaHa?w=145&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Pizza">
+            <h3>Pizza</h3>
+            <p>₹150</p>
+            <button onclick="addToCart('Pizza',150)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.iPFJG1kIOLOEpyFhBXDOCAAAAA?w=115&h=184&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Tea">
+            <h3>Tea</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Tea',30)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.bM9waJGrCHCvECyKx4oe1AHaHa?w=198&h=199&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Egg-Roll">
+            <h3>Egg-Roll</h3>
+            <p>₹80</p>
+            <button onclick="addToCart('Egg-Roll',80)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.endOaBk4LG3-gEvzlMEh-wHaLX?w=186&h=286&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Chicken Roll">
+            <h3>Chicken Roll</h3>
+            <p>₹120</p>
+            <button onclick="addToCart('Chicken Roll',120)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.Ddlq3Ha4IudQgeOUAXCcagHaE7?w=242&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Momo's">
+            <h3>Momo's</h3>
+            <p>₹30</p>
+            <button onclick="addToCart('Momo\'s',30)">Add to Cart</button>
+        </div>
+        <div class="card">
+            <img src="https://th.bing.com/th/id/OIP.Wuc_Nmz81juz3O96Z7KDgAHaFA?w=204&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="Cold Drink">
+            <h3>Cold Drink</h3>
+            <p>₹40</p>
+            <button onclick="addToCart('Cold Drink',40)">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+</section>   <!-- menu section yahan close hota hai -->
+
+<!-- CART SECTION ADD HERE -->
+<section class="cart-section">
+    <h2>Your Cart</h2>
+    <ul id="cartItems"></ul>
+    <p><strong>Total: ₹<span id="totalPrice">0</span></strong></p>
+
+    <button class="order-btn" onclick="orderOnWhatsApp()">
+    Order on WhatsApp 🛒
+</button>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to <b>Baithak Cafe</b>. A cozy place to enjoy fresh coffee,
+        tasty snacks and quality time with friends.
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Near Smart Bazar, Marai Road, Hajipur, Bihar</p>
+    <p>📞 +91 6205992617</p>
+    <p>⏰ Open: 3 PM – 11 PM</p>
+
+    <a class="whatsapp-link" href="https://wa.me/916205992617" target="_blank">
+        Chat on WhatsApp
+    </a>
+    <a class="instagram-link" href="https://www.instagram.com/baithakcafe999?igsh=emt4cG5laWwzenB6" target="_blank">
+        Visit our Instagram
+    </a>
+</section>
+
+<footer>
+    © 2026 Baithak Cafe | Designed by Shubham Singh
+</footer>
+
+<!-- JS LINK -->
+<script src="node.js"></script>
+</body>
+</html>
